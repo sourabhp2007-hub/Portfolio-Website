@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sourabh Patil - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- EmailJS CDN - Free contact form emails -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Sourabh Patil</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm <span class="gradient-text">Sourabh Patil</span></h1>
+            <p class="hero-subtitle">Creative Developer Crafting Digital Experiences</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                <a href="cv.pdf" class="btn btn-download" download>Download CV</a>
+            </div>
+            <button id="theme-toggle" class="theme-toggle">🌙</button>
+        </div>
+        <canvas id="particles-canvas"></canvas>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Computer Engineering graduate passionate about software development and innovative solutions.</p>
+                    <p>Skilled in Python, JavaScript, C, and C++ programming languages.</p>
+                </div>
+                <div class="about-image">
+                    <img src="profile.jpg" alt="Sourabh Patil" style="width:100%; height:400px; object-fit:contain; border-radius:20px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="Todo App" style="width:100%; height:100%; object-fit:cover; border-radius:15px;">
+                    </div>
+<h3>3D Todo Galaxy</h3>
+                    <p>Interactive Todo app in 3D space with Three.js, physics, galaxy theme, voice commands.</p>
+                    <div class="project-links">
+                        <a href="https://threejs.org/examples/#webgl_interactive_cubes" class="project-link" target="_blank">Live Demo</a>
+                        <a href="https://github.com/mrdoob/three.js" class="project-link" target="_blank">View Code</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="ML Dashboard" style="width:100%; height:100%; object-fit:cover; border-radius:15px;">
+                    </div>
+<h3>AI Dashboard</h3>
+                    <p>Python Streamlit ML dashboard with real-time predictions, charts, image analysis.</p>
+                    <div class="project-links">
+                        <a href="https://streamlit.io/gallery?category=data%20science" class="project-link" target="_blank">Live Demo</a>
+                        <a href="https://github.com/streamlit/streamlit" class="project-link" target="_blank">View Code</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="Game" style="width:100%; height:100%; object-fit:cover; border-radius:15px;">
+                    </div>
+<h3>Raytracer Engine</h3>
+                    <p>C++ raytracing engine with real-time rendering, shadows, reflections, 60FPS.</p>
+                    <div class="project-links">
+                        <a href="https://raytracing.github.io/" class="project-link" target="_blank">Live Demo</a>
+                        <a href="https://github.com/RayTracing/raytracing.github.io" class="project-link" target="_blank">View Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skills-list">
+                        <span>Python</span>
+                        <span>JavaScript</span>
+                        <span>C</span>
+                        <span>C++</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skills-list">
+                        <span>Node.js</span>
+                        <span>Python</span>
+                        <span>Express</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skills-list">
+                        <span>Git</span>
+                        <span>Webpack</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Create Something Amazing</h3>
+                    <p>Ready to bring your vision to life? Drop me a message!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span>Email</span>
+                            <p>sourabhqwer91@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <span>Mobile</span>
+                            <p>+91 8830068417</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Sourabh Patil. Made with ❤️ and lots of coffee.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
